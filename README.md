@@ -24,9 +24,12 @@
 
 - **Multi-Platform Support**: Seamlessly download videos from:
   - **YouTube**: Save videos in various resolutions (from 144p to 4K) or extract audio.
+  - **YouTube Playlists**: Download complete playlists with ease.
   - **Instagram**: Download Reels, Posts, and IGTV videos.
   - **Facebook**: Save public videos directly to your device.
+  - **TeraBox**: Download supported files and videos directly.
 - **Quality Selection**: Choose your preferred video quality and format before downloading.
+- **Background Playback**: Keep audio or video playback running while using other apps.
 - **Real-Time Progress**: Track your active downloads with a clean and informative progress bar.
 - **User-Friendly Interface**: A modern, dark-themed UI that is easy to navigate.
 - **Fast & Reliable**: Optimized for speed and stability.
@@ -73,6 +76,31 @@ Monitor the progress of your downloads in real-time.
 
 <div align="center">
   <img src="images/DOWNLOADPROGRESS.png" alt="Download Progress" width="30%" />
+</div>
+
+### **More Powerful Tools**
+Enjoy dedicated support for TeraBox, YouTube playlists, and a built-in video player with background playback.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="images/TeraBox.png" alt="TeraBox Support" width="100%" />
+        <br />
+        <strong>TeraBox Support</strong>
+      </td>
+      <td align="center">
+        <img src="images/YT_Playlist.png" alt="YouTube Playlist Support" width="100%" />
+        <br />
+        <strong>YouTube Playlist Support</strong>
+      </td>
+      <td align="center">
+        <img src="images/Video-Player.png" alt="Video Player with Background Playback" width="100%" />
+        <br />
+        <strong>Video Player & Background Playback</strong>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ## 📥 Download
